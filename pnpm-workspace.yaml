@@ -43,20 +43,20 @@ catalog:
 
 catalogs:
   dxos:
-    '@dxos/app-framework': 'https://pkg.pr.new/dxos/dxos/@dxos/app-framework@04cf4bc'
-    '@dxos/app-toolkit': 'https://pkg.pr.new/dxos/dxos/@dxos/app-toolkit@04cf4bc'
-    '@dxos/compute': 'https://pkg.pr.new/dxos/dxos/@dxos/compute@04cf4bc'
-    '@dxos/echo': 'https://pkg.pr.new/dxos/dxos/@dxos/echo@04cf4bc'
-    '@dxos/echo-react': 'https://pkg.pr.new/dxos/dxos/@dxos/echo-react@04cf4bc'
-    '@dxos/eslint-plugin-rules': 'https://pkg.pr.new/dxos/dxos/@dxos/eslint-plugin-rules@04cf4bc'
-    '@dxos/log': 'https://pkg.pr.new/dxos/dxos/@dxos/log@04cf4bc'
-    '@dxos/plugin-client': 'https://pkg.pr.new/dxos/dxos/@dxos/plugin-client@04cf4bc'
-    '@dxos/plugin-game': 'https://pkg.pr.new/dxos/dxos/@dxos/plugin-game@04cf4bc'
-    '@dxos/plugin-testing': 'https://pkg.pr.new/dxos/dxos/@dxos/plugin-testing@04cf4bc'
-    '@dxos/react-ui': 'https://pkg.pr.new/dxos/dxos/@dxos/react-ui@04cf4bc'
-    '@dxos/storybook-addon-logger': 'https://pkg.pr.new/dxos/dxos/@dxos/storybook-addon-logger@04cf4bc'
-    '@dxos/ui-theme': 'https://pkg.pr.new/dxos/dxos/@dxos/ui-theme@04cf4bc'
-    '@dxos/util': 'https://pkg.pr.new/dxos/dxos/@dxos/util@04cf4bc'
+    '@dxos/app-framework': 'https://pkg.pr.new/dxos/dxos/@dxos/app-framework@ed258ce'
+    '@dxos/app-toolkit': 'https://pkg.pr.new/dxos/dxos/@dxos/app-toolkit@ed258ce'
+    '@dxos/compute': 'https://pkg.pr.new/dxos/dxos/@dxos/compute@ed258ce'
+    '@dxos/echo': 'https://pkg.pr.new/dxos/dxos/@dxos/echo@ed258ce'
+    '@dxos/echo-react': 'https://pkg.pr.new/dxos/dxos/@dxos/echo-react@ed258ce'
+    '@dxos/eslint-plugin-rules': 'https://pkg.pr.new/dxos/dxos/@dxos/eslint-plugin-rules@ed258ce'
+    '@dxos/log': 'https://pkg.pr.new/dxos/dxos/@dxos/log@ed258ce'
+    '@dxos/plugin-client': 'https://pkg.pr.new/dxos/dxos/@dxos/plugin-client@ed258ce'
+    '@dxos/plugin-game': 'https://pkg.pr.new/dxos/dxos/@dxos/plugin-game@ed258ce'
+    '@dxos/plugin-testing': 'https://pkg.pr.new/dxos/dxos/@dxos/plugin-testing@ed258ce'
+    '@dxos/react-ui': 'https://pkg.pr.new/dxos/dxos/@dxos/react-ui@ed258ce'
+    '@dxos/storybook-addon-logger': 'https://pkg.pr.new/dxos/dxos/@dxos/storybook-addon-logger@ed258ce'
+    '@dxos/ui-theme': 'https://pkg.pr.new/dxos/dxos/@dxos/ui-theme@ed258ce'
+    '@dxos/util': 'https://pkg.pr.new/dxos/dxos/@dxos/util@ed258ce'
 
 # pnpm 10 blocks dependency build scripts by default. `better-sqlite3` is a native addon the client
 # loads when a plugin-activation test boots a real client, and without its compiled binding the
