@@ -20,6 +20,12 @@ inputs:
 runs:
   using: 'composite'
   steps:
+    # proto 0.58.2 asks `ghcr.io/moonrepo` for the plugin behind each tool's shim, which `.moon/toolchains.yml`
+    # cannot relocate; drop with a proto release that knows the org's new name (titon/moon#2903).
+    - name: Point proto at the renamed plugin registry
+      run: echo "PROTO_BUILTIN_REGISTRY_NAMESPACE=titon" >> "$GITHUB_ENV"
+      shell: bash
+
     # Installs proto + the toolchain pinned in .prototools (node, pnpm, moon).
     - uses: moonrepo/setup-toolchain@v0
       with:
